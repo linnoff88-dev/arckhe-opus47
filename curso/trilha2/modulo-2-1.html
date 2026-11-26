@@ -60,7 +60,7 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 <rect width="700" height="220" fill="url(#bgGrad1)" rx="8"/>
 <text x="350" y="28" text-anchor="middle" fill="#a3a3a3" font-size="12" font-family="Inter">BRIEFING ICCA — 4 BLOCOS EMPILHADOS</text>
 <rect x="150" y="55" width="400" height="32" rx="4" fill="#1e40af" opacity="0.3" stroke="#60a5fa" stroke-width="1.5"/><text x="350" y="76" text-anchor="middle" fill="#60a5fa" font-size="13" font-weight="700" font-family="Inter">🎯 INTENT — o quê e por quê</text>
-<rect x="150" y="93" width="400" height="32" rx="4" fill="#1e40af" opacity="0.3" stroke="#60a5fa" stroke-width="1.5"/><text x="350" y="114" text-anchor="middle" fill="#60a5fa" font-size="13" font-weight="700" font-family="Inter">🚧 CONSTRAINTS — o que não pode quebrar</text>
+<rect x="150" y="93" width="400" height="32" rx="4" fill="#1e40af" opacity="0.3" stroke="#60a5fa" stroke-width="1.5"/><text x="350" y="114" text-anchor="middle" fill="#60a5fa" font-size="13" font-weight="700" font-family="Inter">🚧 CONSTRAINTS — o que nêo pode quebrar</text>
 <rect x="150" y="131" width="400" height="32" rx="4" fill="#1e40af" opacity="0.3" stroke="#60a5fa" stroke-width="1.5"/><text x="350" y="152" text-anchor="middle" fill="#60a5fa" font-size="13" font-weight="700" font-family="Inter">✅ CRITERIA — como saber que terminou</text>
 <rect x="150" y="169" width="400" height="32" rx="4" fill="#1e40af" opacity="0.3" stroke="#60a5fa" stroke-width="1.5"/><text x="350" y="190" text-anchor="middle" fill="#60a5fa" font-size="13" font-weight="700" font-family="Inter">📁 ARQUIVOS — onde procurar e mexer</text>
 </svg>
@@ -69,18 +69,18 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 <section id="topico-1" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">🎯 Intent — o quê e por quê</h2></div>
 <p class="text-neutral-300 mb-6 leading-relaxed">Declare <strong class="text-blue-400">objetivo</strong> e <strong class="text-blue-400">motivo de negócio</strong> em 1–3 linhas. Intent alto define a fronteira entre "fazer certo" e "fazer o certo".</p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">💡</span> Conceito</h3>
-<p class="text-neutral-300 mb-3">Intent = What + Why. Sem "Why", o modelo não sabe onde cortar escopo.</p>
+<p class="text-neutral-300 mb-3">Intent = What + Why. Sem "Why", o modelo nêo sabe onde cortar escopo.</p>
 <pre class="bg-dark-900 rounded p-3 text-xs text-neutral-300 overflow-x-auto"><code>✗ Ruim:  "Arruma o login"
 ✓ Bom:   "Bug: login falha com email maiúsculo. Causa
-          reclamação semanal de ~15 usuários. Quero
-          normalização case-insensitive na validação."</code></pre></div>
+          reclamaçêo semanal de ~15 usuários. Quero
+          normalizaçêo case-insensitive na validaçêo."</code></pre></div>
 </section>
 
-<section id="topico-2" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">🚧 Constraints — o que não pode quebrar</h2></div>
+<section id="topico-2" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">🚧 Constraints — o que nêo pode quebrar</h2></div>
 <p class="text-neutral-300 mb-6 leading-relaxed">Lista de <strong class="text-blue-400">invariantes</strong>. Sem constraints, o 4.7 pode refatorar APIs públicas "por iniciativa".</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-3">✓ Fazer</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>"Não mudar assinatura de <code>getUser()</code>"</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>"Preservar todos os testes existentes"</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>"Sem alterar schema da tabela users"</span></li></ul></div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-3">✗ Evitar</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Seja cuidadoso" (vago)</span></li><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Não quebre nada" (inútil)</span></li><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Use boas práticas" (anti-pattern)</span></li></ul></div>
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-3">✓ Fazer</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>"Nêo mudar assinatura de <code>getUser()</code>"</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>"Preservar todos os testes existentes"</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>"Sem alterar schema da tabela users"</span></li></ul></div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-3">✗ Evitar</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Seja cuidadoso" (vago)</span></li><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Nêo quebre nada" (inútil)</span></li><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"Use boas práticas" (anti-pattern)</span></li></ul></div>
 </div>
 </section>
 
@@ -100,16 +100,16 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 - LER:      /src/auth/validators.ts, /src/auth/login.ts
 - MEXER:    /src/auth/validators.ts
 - TESTAR:   /tests/auth/login.test.ts
-- IGNORAR:  /src/auth/oauth/* (não é esse fluxo)</code></pre></div>
+- IGNORAR:  /src/auth/oauth/* (nêo é esse fluxo)</code></pre></div>
 </section>
 
 <section id="topico-5" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold">🧩 A ordem importa?</h2></div>
 <p class="text-neutral-300 mb-6 leading-relaxed">Sequência recomendada: <strong class="text-blue-400">Intent → Arquivos → Constraints → Criteria</strong>.</p>
 <div class="space-y-4">
 <div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold text-white mb-1">Intent primeiro</h4><p class="text-neutral-300 text-sm">Ancora o objetivo antes dos detalhes.</p></div></div>
-<div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold text-white mb-1">Arquivos em seguida</h4><p class="text-neutral-300 text-sm">Amarra contexto concreto cedo, reduz especulação.</p></div></div>
-<div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold text-white mb-1">Constraints</h4><p class="text-neutral-300 text-sm">Define guarda-corpos antes da ação.</p></div></div>
-<div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold text-white mb-1">Criteria por último</h4><p class="text-neutral-300 text-sm">Fecha com teste de aceitação — fica fresh no fim.</p></div></div>
+<div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold text-white mb-1">Arquivos em seguida</h4><p class="text-neutral-300 text-sm">Amarra contexto concreto cedo, reduz especulaçêo.</p></div></div>
+<div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold text-white mb-1">Constraints</h4><p class="text-neutral-300 text-sm">Define guarda-corpos antes da açêo.</p></div></div>
+<div class="flex items-start space-x-4"><div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">4</span></div><div class="flex-1 bg-dark-800 rounded-xl p-4 border border-dark-600"><h4 class="font-semibold text-white mb-1">Criteria por último</h4><p class="text-neutral-300 text-sm">Fecha com teste de aceitaçêo — fica fresh no fim.</p></div></div>
 </div>
 </section>
 
@@ -119,7 +119,7 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 <tbody class="divide-y divide-dark-600">
 <tr><td class="p-4 text-blue-400 font-bold">Bug fix simples</td><td class="p-4 text-neutral-300">8–20</td><td class="p-4 text-neutral-500">&lt;5: drip-feed. &gt;30: over-spec</td></tr>
 <tr><td class="p-4 text-blue-400 font-bold">Feature</td><td class="p-4 text-neutral-300">20–60</td><td class="p-4 text-neutral-500">&gt;100: quebrar em 2</td></tr>
-<tr><td class="p-4 text-blue-400 font-bold">Migração</td><td class="p-4 text-neutral-300">60–120</td><td class="p-4 text-neutral-500">&gt;200: falta um doc linkado</td></tr>
+<tr><td class="p-4 text-blue-400 font-bold">Migraçêo</td><td class="p-4 text-neutral-300">60–120</td><td class="p-4 text-neutral-500">&gt;200: falta um doc linkado</td></tr>
 <tr><td class="p-4 text-blue-400 font-bold">Review/análise</td><td class="p-4 text-neutral-300">10–30</td><td class="p-4 text-neutral-500">Intent confuso se &gt;40</td></tr>
 </tbody></table></div>
 </section>

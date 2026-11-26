@@ -66,8 +66,8 @@ html:not(.dark) .text-blue-400{color:#2563eb}html:not(.dark) .bg-blue-900\/20{ba
 </div>
 
 <section id="topico-1" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">🔤 Tokenizer novo</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O tokenizer foi atualizado no 4.7. Uma mesma string pode contabilizar número <strong class="text-emerald-400">diferente</strong> de tokens em relação ao 4.6 — não é percentagem fixa, varia por conteúdo.</p>
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> Implicação prática</h3><p class="text-neutral-300">Comparações de benchmark 4.6 vs 4.7 precisam <strong>contar novamente</strong>. Não confie em cálculos salvos do 4.6.</p></div>
+<p class="text-neutral-300 mb-6 leading-relaxed">O tokenizer foi atualizado no 4.7. Uma mesma string pode contabilizar número <strong class="text-emerald-400">diferente</strong> de tokens em relaçêo ao 4.6 — nêo é percentagem fixa, varia por conteúdo.</p>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6"><h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">📊</span> Implicaçêo prática</h3><p class="text-neutral-300">Comparações de benchmark 4.6 vs 4.7 precisam <strong>contar novamente</strong>. Nêo confie em cálculos salvos do 4.6.</p></div>
 </section>
 
 <section id="topico-2" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">📊 Sessões longas = mais tokens</h2></div>
@@ -76,7 +76,7 @@ html:not(.dark) .text-blue-400{color:#2563eb}html:not(.dark) .bg-blue-900\/20{ba
 </section>
 
 <section id="topico-3" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">💹 Medindo com /usage</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O Claude Code tem um slash command novo: <code class="text-emerald-400">/usage</code>. Mostra consumo da sessão atual e histórico recente.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O Claude Code tem um slash command novo: <code class="text-emerald-400">/usage</code>. Mostra consumo da sessêo atual e histórico recente.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4"><pre class="text-xs text-neutral-300 overflow-x-auto"><code>/usage
 # Output típico:
 # Session: 12,430 tokens (in: 8,200 | out: 4,230)
@@ -86,9 +86,9 @@ html:not(.dark) .text-blue-400{color:#2563eb}html:not(.dark) .bg-blue-900\/20{ba
 </section>
 
 <section id="topico-4" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">4</span><h2 class="text-2xl font-bold">⚖️ Qualidade × tokens</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">A unidade correta é <strong class="text-emerald-400">tokens por tarefa concluída</strong>, não por turno. O 4.7 custa mais por resposta mas geralmente precisa de <strong>menos turnos</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">A unidade correta é <strong class="text-emerald-400">tokens por tarefa concluída</strong>, nêo por turno. O 4.7 custa mais por resposta mas geralmente precisa de <strong>menos turnos</strong>.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-2">✗ Métrica enganosa</h4><p class="text-neutral-300 text-sm">"4.7 consome 40% mais tokens por resposta" — sozinho não diz nada.</p></div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-2">✗ Métrica enganosa</h4><p class="text-neutral-300 text-sm">"4.7 consome 40% mais tokens por resposta" — sozinho nêo diz nada.</p></div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-2">✓ Métrica real</h4><p class="text-neutral-300 text-sm">"4.7 entrega a mesma feature em 22k tokens e 1 turno humano; 4.6 precisava de 30k e 4 turnos."</p></div>
 </div>
 </section>
@@ -107,7 +107,7 @@ html:not(.dark) .text-blue-400{color:#2563eb}html:not(.dark) .bg-blue-900\/20{ba
 <section id="topico-6" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold">📉 Sinais de desperdício</h2></div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">✗ Sintomas</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Sessões drip-fed com 8+ turnos humanos</span></li><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Scaffolding "every N tool calls, summarize"</span></li><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Mesmo arquivo sendo lido 3+ vezes</span></li><li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Contexto de conversas velhas ainda carregado</span></li></ul></div>
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">✓ Curas</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Briefing ICCA (Trilha 2)</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Auditoria de prompts (Trilha 4)</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Compact proativo com hint</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Sessão nova para tarefa nova</span></li></ul></div>
+<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">✓ Curas</h4><ul class="space-y-2 text-neutral-300 text-sm"><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Briefing ICCA (Trilha 2)</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Auditoria de prompts (Trilha 4)</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Compact proativo com hint</span></li><li class="flex items-start space-x-2"><span class="text-emerald-400">✓</span><span>Sessêo nova para tarefa nova</span></li></ul></div>
 </div>
 </section>
 
@@ -115,8 +115,8 @@ html:not(.dark) .text-blue-400{color:#2563eb}html:not(.dark) .bg-blue-900\/20{ba
 <ul class="space-y-3 text-neutral-300 mb-6">
 <li class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong>Effort calibrado por tarefa</strong> — rode em <code>low</code> quando apropriado (lookup, diff pequeno)</div></li>
 <li class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong>Briefing completo</strong> evita idas e voltas</div></li>
-<li class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong>Compact com hint</strong> descarta ruído quando sessão infla</div></li>
-<li class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong>Subagente</strong> quando o output intermediário não importa</div></li>
+<li class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong>Compact com hint</strong> descarta ruído quando sessêo infla</div></li>
+<li class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong>Subagente</strong> quando o output intermediário nêo importa</div></li>
 </ul>
 </section>
 
@@ -124,7 +124,7 @@ html:not(.dark) .text-blue-400{color:#2563eb}html:not(.dark) .bg-blue-900\/20{ba
 <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📋</span> Resumo</h2>
 <div class="space-y-4 mb-8">
 <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Tokenizer novo</strong><span class="text-neutral-400"> — recontar antes de comparar</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">/usage</strong><span class="text-neutral-400"> — seu melhor amigo de medição</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">/usage</strong><span class="text-neutral-400"> — seu melhor amigo de mediçêo</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Tokens por tarefa</strong><span class="text-neutral-400"> — a unidade que importa</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Orçamento baseline</strong><span class="text-neutral-400"> — sabe quando algo está errado</span></div></div>
 </div>

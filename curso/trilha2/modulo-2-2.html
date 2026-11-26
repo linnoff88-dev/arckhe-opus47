@@ -42,7 +42,7 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.2</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-4">📋 Templates ICCA Prontos</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">6 templates copy/paste para bug, feature, debug, refactor, migração e integração. Mais 1 receita para virar snippets do seu editor.</p>
+<p class="text-lg text-neutral-400 max-w-3xl">6 templates copy/paste para bug, feature, debug, refactor, migraçêo e integraçêo. Mais 1 receita para virar snippets do seu editor.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">7</div><div class="text-xs text-neutral-400">Tópicos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">40</div><div class="text-xs text-neutral-400">Minutos</div></div>
@@ -68,7 +68,7 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 </div>
 
 <section id="topico-1" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">🐛 Template — Bug fix</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O formato mais usado. Foca em reprodução concreta e critério binário.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O formato mais usado. Foca em reproduçêo concreta e critério binário.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
 Bug: [sintoma em 1 frase]
 Impacto: [quem é afetado, com que frequência]
@@ -79,7 +79,7 @@ Repro: [passos ou curl/payload]
 - Teste que deve passar: [path::caso]
 
 # CONSTRAINTS
-- Não alterar [assinatura/schema/etc]
+- Nêo alterar [assinatura/schema/etc]
 - Sem cleanup adjacente
 
 # CRITERIA
@@ -95,27 +95,27 @@ Motivo de negócio: [uma frase mensurável]
 Comportamento esperado: [happy path em 3 linhas]
 
 # ARQUIVOS
-- Novos: [paths que serão criados]
+- Novos: [paths que serêo criados]
 - Alterar: [paths]
-- Não tocar: [paths relacionados mas fora do escopo]
+- Nêo tocar: [paths relacionados mas fora do escopo]
 
 # CONSTRAINTS
 - API pública mantida
-- [framework/versão] compatível
+- [framework/versêo] compatível
 - Sem novas deps sem avisar
 
 # CRITERIA
 - Testes novos passam: [path]
 - Nenhum teste existente quebra
-- Feature toggle: [flag] (desativada por padrão)</code></pre></div>
+- Feature toggle: [flag] (desativada por padrêo)</code></pre></div>
 </section>
 
-<section id="topico-3" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🔎 Template — Investigação/debug</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Separa diagnóstico de correção. Pede hipóteses ranqueadas.</p>
+<section id="topico-3" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🔎 Template — Investigaçêo/debug</h2></div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Separa diagnóstico de correçêo. Pede hipóteses ranqueadas.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
-Entender por que [sintoma]. NÃO corrigir ainda.
+Entender por que [sintoma]. NêO corrigir ainda.
 Output: 3 hipóteses ranqueadas por probabilidade,
-        cada uma com teste de confirmação.
+        cada uma com teste de confirmaçêo.
 
 # ARQUIVOS
 - Logs: [path]
@@ -123,19 +123,19 @@ Output: 3 hipóteses ranqueadas por probabilidade,
 - Config relevante: [path]
 
 # CONSTRAINTS
-- Não edite código
-- Não rode comandos destrutivos
+- Nêo edite código
+- Nêo rode comandos destrutivos
 
 # CRITERIA
 - 3 hipóteses concretas
 - Cada hipótese com evidência + contra-evidência
-- Recomendação final</code></pre></div>
+- Recomendaçêo final</code></pre></div>
 </section>
 
 <section id="topico-4" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span><h2 class="text-2xl font-bold">🔄 Template — Refactor multi-arquivo</h2></div>
 <p class="text-neutral-300 mb-6 leading-relaxed">O maior buraco de tokens quando mal-briefado. Liste todos os call-sites.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
-Refatorar [padrão] para [padrão novo]
+Refatorar [padrêo] para [padrêo novo]
 Motivo: [dado concreto — 3x copy/paste, DRY, etc]
 
 # ARQUIVOS (todos os call-sites)
@@ -155,8 +155,8 @@ Motivo: [dado concreto — 3x copy/paste, DRY, etc]
 - Sem `any` novos</code></pre></div>
 </section>
 
-<section id="topico-5" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold">📚 Template — Migração de legado</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Sem spec escrita, alucinação é garantida. Testes caracterizadores primeiro.</p>
+<section id="topico-5" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold">📚 Template — Migraçêo de legado</h2></div>
+<p class="text-neutral-300 mb-6 leading-relaxed">Sem spec escrita, alucinaçêo é garantida. Testes caracterizadores primeiro.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
 Migrar [módulo] de [tech A] para [tech B]
 Critério de equivalência: comportamento em [spec link]
@@ -167,20 +167,20 @@ Critério de equivalência: comportamento em [spec link]
 - Testes caracterizadores: [path] (criar antes)
 
 # CONSTRAINTS
-- Nenhuma regressão nos testes caracterizadores
+- Nenhuma regressêo nos testes caracterizadores
 - API pública inalterada
-- Deprecation warning nos call-sites, não remoção
+- Deprecation warning nos call-sites, nêo remoçêo
 
 # CRITERIA
 - Testes caracterizadores ≥ 20 casos
 - Cobertura de linha ≥ 85%
-- Doc de migração em /docs/migrations/[nome].md</code></pre></div>
+- Doc de migraçêo em /docs/migrations/[nome].md</code></pre></div>
 </section>
 
-<section id="topico-6" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold">🔗 Template — Integração com API externa</h2></div>
+<section id="topico-6" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold">🔗 Template — Integraçêo com API externa</h2></div>
 <p class="text-neutral-300 mb-6 leading-relaxed">Falham mais por premissa oculta que por código. Nunca deixe o modelo inferir auth.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
-Integrar com [API Xyz] para [ação específica]
+Integrar com [API Xyz] para [açêo específica]
 
 # CONTRATOS
 - Endpoint: POST https://api.xyz/v1/...
@@ -221,7 +221,7 @@ Integrar com [API Xyz] para [ação específica]
 <section class="mb-12"><div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
 <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📋</span> Resumo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">6 templates</strong><span class="text-neutral-400"> — bug, feature, debug, refactor, migração, API</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">6 templates</strong><span class="text-neutral-400"> — bug, feature, debug, refactor, migraçêo, API</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Todos seguem ICCA</strong><span class="text-neutral-400"> — mesma espinha dorsal</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Snippet por template</strong><span class="text-neutral-400"> — VSCode/Alfred/Claude Code</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Versione no git</strong><span class="text-neutral-400"> — equipe alinhada</span></div></div>

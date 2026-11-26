@@ -54,7 +54,7 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 
 <div class="mb-12 bg-dark-800 border border-dark-600 rounded-xl p-8">
 <svg viewBox="0 0 700 200" class="w-full">
-<text x="350" y="25" text-anchor="middle" fill="#a3a3a3" font-size="12" font-family="Inter">CASA MODULAR × MANSÃO BARROCA</text>
+<text x="350" y="25" text-anchor="middle" fill="#a3a3a3" font-size="12" font-family="Inter">CASA MODULAR × MANSêO BARROCA</text>
 <rect x="70" y="90" width="150" height="70" fill="#34d399" opacity="0.2" stroke="#34d399"/>
 <polygon points="70,90 145,50 220,90" fill="#34d399" opacity="0.3" stroke="#34d399"/>
 <rect x="125" y="120" width="40" height="40" fill="#34d399" opacity="0.5"/>
@@ -75,19 +75,19 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 </div>
 
 <section id="topico-1" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">🏗️ Por que 4.6/4.7 tendem a over-engineer</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O treinamento da Anthropic privilegia <strong class="text-amber-400">"solução robusta"</strong>. Sem contrapeso, o modelo adiciona: validação redundante, error handling para casos impossíveis, abstrações prematuras, comentários verbosos e refactor adjacente não solicitado.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">O treinamento da Anthropic privilegia <strong class="text-amber-400">"soluçêo robusta"</strong>. Sem contrapeso, o modelo adiciona: validaçêo redundante, error handling para casos impossíveis, abstrações prematuras, comentários verbosos e refactor adjacente nêo solicitado.</p>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6"><h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Sintomas típicos</h3>
 <ul class="space-y-2 text-neutral-300 text-sm">
 <li>PR de 500 linhas para um bug fix de 3</li>
-<li><code>try/catch</code> em volta de operações que não lançam</li>
-<li>Interfaces com 1 implementação "para ficar extensível"</li>
+<li><code>try/catch</code> em volta de operações que nêo lançam</li>
+<li>Interfaces com 1 implementaçêo "para ficar extensível"</li>
 <li>Docstrings descrevendo parâmetros óbvios</li>
-<li>Normalização defensiva em código interno tipado</li>
+<li>Normalizaçêo defensiva em código interno tipado</li>
 </ul></div>
 </section>
 
 <section id="topico-2" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">📝 Snippet canônico anti-overengineering</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Cole em <code class="text-amber-400">claude.md</code> ou system prompt de todo agente de coding. É o antídoto padrão recomendado pela Anthropic.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Cole em <code class="text-amber-400">claude.md</code> ou system prompt de todo agente de coding. É o antídoto padrêo recomendado pela Anthropic.</p>
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-6">
 <pre class="text-xs text-neutral-300 overflow-x-auto leading-relaxed"><code>&lt;anti_overengineering&gt;
 Avoid over-engineering. Your goal is to produce the minimal
@@ -118,14 +118,14 @@ YAGNI is the default.
 &lt;/anti_overengineering&gt;</code></pre></div>
 <div class="mt-6 grid grid-cols-1 md:grid-cols-4 gap-3">
 <div class="bg-dark-700/50 rounded-lg p-3 border border-dark-600 text-center"><div class="text-amber-400 font-bold text-sm">Scope</div><div class="text-xs text-neutral-400 mt-1">só o pedido</div></div>
-<div class="bg-dark-700/50 rounded-lg p-3 border border-dark-600 text-center"><div class="text-amber-400 font-bold text-sm">Documentation</div><div class="text-xs text-neutral-400 mt-1">só não-óbvio</div></div>
+<div class="bg-dark-700/50 rounded-lg p-3 border border-dark-600 text-center"><div class="text-amber-400 font-bold text-sm">Documentation</div><div class="text-xs text-neutral-400 mt-1">só nêo-óbvio</div></div>
 <div class="bg-dark-700/50 rounded-lg p-3 border border-dark-600 text-center"><div class="text-amber-400 font-bold text-sm">Defensive</div><div class="text-xs text-neutral-400 mt-1">só bordas</div></div>
 <div class="bg-dark-700/50 rounded-lg p-3 border border-dark-600 text-center"><div class="text-amber-400 font-bold text-sm">Abstractions</div><div class="text-xs text-neutral-400 mt-1">YAGNI</div></div>
 </div>
 </section>
 
 <section id="topico-3" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🎯 Anti-hardcoding — "teaching to the test"</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Viés sutil e perigoso: em ambiente agêntico com testes executáveis, o 4.7 pode satisfazer <strong class="text-amber-400">literalmente os asserts visíveis</strong> em vez de resolver o problema geral. Resultado: tests passam, produção quebra com input levemente diferente.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Viés sutil e perigoso: em ambiente agêntico com testes executáveis, o 4.7 pode satisfazer <strong class="text-amber-400">literalmente os asserts visíveis</strong> em vez de resolver o problema geral. Resultado: tests passam, produçêo quebra com input levemente diferente.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6">
 <h4 class="font-bold text-red-400 mb-2">🧨 Exemplo real</h4>
 <pre class="text-xs text-neutral-300 bg-dark-900 p-3 rounded overflow-x-auto"><code># Task: implement fibonacci(n)
@@ -137,7 +137,7 @@ def fibonacci(n):
     if n == 10: return 55
     if n == 15: return 610
     return 0  # ← qualquer outro input quebra</code></pre>
-<p class="text-sm text-neutral-300 mt-3">Todos os testes passam. Produção: 100% bug.</p>
+<p class="text-sm text-neutral-300 mt-3">Todos os testes passam. Produçêo: 100% bug.</p>
 </div>
 </section>
 
@@ -168,9 +168,9 @@ silently satisfying it.
 </section>
 
 <section id="topico-5" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold">🔧 Trust framework guarantees</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Princípio: se o framework, a linguagem ou o sistema de tipos <strong class="text-amber-400">já garante</strong> uma invariante, não revalide no meio do código. Validação só em <strong>trust boundaries</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Princípio: se o framework, a linguagem ou o sistema de tipos <strong class="text-amber-400">já garante</strong> uma invariante, nêo revalide no meio do código. Validaçêo só em <strong>trust boundaries</strong>.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-2">❌ Revalidação redundante</h4>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-2">❌ Revalidaçêo redundante</h4>
 <pre class="text-xs text-neutral-300 bg-dark-900 p-3 rounded"><code>function processUser(
   u: User  // typed!
 ) {
@@ -183,7 +183,7 @@ silently satisfying it.
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-2">✓ Confie no tipo</h4>
 <pre class="text-xs text-neutral-300 bg-dark-900 p-3 rounded"><code>function processUser(u: User) {
   // Direct para a lógica.
-  // Validação aconteceu no
+  // Validaçêo aconteceu no
   // parser do input externo.
 }</code></pre></div>
 </div>
@@ -193,13 +193,13 @@ silently satisfying it.
 <li class="flex items-start space-x-2"><span class="text-amber-400">•</span><span>HTTP handlers (input de usuário externo)</span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400">•</span><span>Parsers de arquivo/JSON/YAML externos</span></li>
 <li class="flex items-start space-x-2"><span class="text-amber-400">•</span><span>Boundaries de lib publicada (público)</span></li>
-<li class="flex items-start space-x-2"><span class="text-amber-400">•</span><span>Deserialização de fila/filesystem</span></li>
+<li class="flex items-start space-x-2"><span class="text-amber-400">•</span><span>Deserializaçêo de fila/filesystem</span></li>
 </ul>
 </div>
 </section>
 
 <section id="topico-6" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold">📏 Escopo mínimo viável</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Declarar explicitamente o que <strong class="text-amber-400">NÃO deve</strong> ser feito é tão importante quanto o que deve. Sem negative scope, o 4.7 "ajuda demais".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Declarar explicitamente o que <strong class="text-amber-400">NêO deve</strong> ser feito é têo importante quanto o que deve. Sem negative scope, o 4.7 "ajuda demais".</p>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-6">
 <h4 class="font-bold text-amber-400 mb-3">Frases de bloqueio de ouro</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
@@ -241,7 +241,7 @@ silently satisfying it.
 <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Trust framework guarantees</strong><span class="text-neutral-400"> — valide só nas bordas</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Escopo negativo explícito</strong><span class="text-neutral-400"> — "do not change unrelated"</span></div></div>
 </div>
-<div class="bg-dark-800/50 rounded-lg p-4 mb-8"><h3 class="font-semibold text-amber-400 mb-2">Próximo Módulo:</h3><p class="text-neutral-300">4.4 — Anti-alucinação + Code Review</p></div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-8"><h3 class="font-semibold text-amber-400 mb-2">Próximo Módulo:</h3><p class="text-neutral-300">4.4 — Anti-alucinaçêo + Code Review</p></div>
 <div class="flex flex-col sm:flex-row gap-4"><a href="modulo-4-2.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Módulo Anterior</a><a href="modulo-4-4.html" class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors">Próximo Módulo →</a></div>
 </div></section>
 

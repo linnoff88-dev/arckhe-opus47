@@ -69,9 +69,9 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 </svg>
 </div>
 
-<section id="topico-1" class="mb-12"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">🎯 Princípio da paralelização</h2></div>
-<p class="text-neutral-300 mb-4 leading-relaxed">A regra é uma só: <strong class="text-purple-400">se o output de A não alimenta B, rodar juntos</strong>.</p>
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5"><p class="text-sm text-neutral-300"><strong class="text-blue-400">Teste de independência:</strong> consigo executar as duas ações em ordem inversa sem quebrar? Se sim, são independentes.</p></div>
+<section id="topico-1" class="mb-12"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">🎯 Princípio da paralelizaçêo</h2></div>
+<p class="text-neutral-300 mb-4 leading-relaxed">A regra é uma só: <strong class="text-purple-400">se o output de A nêo alimenta B, rodar juntos</strong>.</p>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-5"><p class="text-sm text-neutral-300"><strong class="text-blue-400">Teste de independência:</strong> consigo executar as duas ações em ordem inversa sem quebrar? Se sim, sêo independentes.</p></div>
 </section>
 
 <section id="topico-2" class="mb-12"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">📋 Prompt canônico</h2></div>
@@ -90,7 +90,7 @@ required parameter is unknown, read or ask first.
 &lt;/use_parallel_tool_calls&gt;</code></pre></div>
 </section>
 
-<section id="topico-3" class="mb-12"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🔗 Quando NÃO paralelizar</h2></div>
+<section id="topico-3" class="mb-12"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🔗 Quando NêO paralelizar</h2></div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5"><h4 class="font-bold text-red-400 mb-2">✗ Dependente</h4><ul class="space-y-1 text-sm text-neutral-300"><li>• Read → Edit (precisa ler antes)</li><li>• Grep → Read (precisa achar antes)</li><li>• Bash "mkdir x" → Bash "cd x/..."</li><li>• Install dep → import dela</li></ul></div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-5"><h4 class="font-bold text-emerald-400 mb-2">✓ Independente</h4><ul class="space-y-1 text-sm text-neutral-300"><li>• Read A, Read B, Read C</li><li>• git status + git diff + git log</li><li>• npm run lint + test + typecheck</li><li>• Grep pattern1 + Grep pattern2</li></ul></div>
@@ -110,7 +110,7 @@ required parameter is unknown, read or ask first.
 
 <section id="topico-5" class="mb-12"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold">🔐 Never guess parameters</h2></div>
 <p class="text-neutral-300 mb-4">Paralelismo incentiva pular coleta de dados. A regra proíbe explicitamente:</p>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-5"><p class="text-neutral-300"><strong class="text-primary">"Never use placeholders or guess missing parameters."</strong> Se falta um path, ID ou valor, o modelo lê/pergunta <em>antes</em>; não chuta no paralelo.</p></div>
+<div class="bg-primary/10 rounded-xl border border-primary/40 p-5"><p class="text-neutral-300"><strong class="text-primary">"Never use placeholders or guess missing parameters."</strong> Se falta um path, ID ou valor, o modelo lê/pergunta <em>antes</em>; nêo chuta no paralelo.</p></div>
 </section>
 
 <section id="topico-6" class="mb-12"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold">🍳 Micro-receitas de fan-out</h2></div>
@@ -125,7 +125,7 @@ required parameter is unknown, read or ask first.
 </section>
 
 <section id="topico-7" class="mb-12"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">7</span><h2 class="text-2xl font-bold">📊 Medindo wall-clock</h2></div>
-<p class="text-neutral-300 mb-4">Tokens não mostram ganho — só o relógio mostra. Registre:</p>
+<p class="text-neutral-300 mb-4">Tokens nêo mostram ganho — só o relógio mostra. Registre:</p>
 <ul class="space-y-2 text-neutral-300 mb-4">
 <li class="flex items-start space-x-3"><span class="text-purple-400 mt-1">•</span><div><strong>Start:</strong> timestamp quando você enviou o briefing</div></li>
 <li class="flex items-start space-x-3"><span class="text-purple-400 mt-1">•</span><div><strong>End:</strong> timestamp quando a resposta final veio</div></li>
@@ -139,8 +139,8 @@ required parameter is unknown, read or ask first.
 <div class="space-y-3 mb-8">
 <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Independentes em paralelo</strong><span class="text-neutral-400"> — teste da ordem inversa</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Bloco use_parallel_tool_calls</strong><span class="text-neutral-400"> — copy/paste canônico</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Never guess parameters</strong><span class="text-neutral-400"> — regra anti-alucinação</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Wall-clock é o KPI</strong><span class="text-neutral-400"> — não tokens</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Never guess parameters</strong><span class="text-neutral-400"> — regra anti-alucinaçêo</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Wall-clock é o KPI</strong><span class="text-neutral-400"> — nêo tokens</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-6"><h3 class="font-semibold text-purple-400 mb-2">Próximo Módulo:</h3><p class="text-neutral-300">3.3 — Subagentes Explícitos</p></div>
 <div class="flex flex-col sm:flex-row gap-4"><a href="modulo-3-1.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Módulo Anterior</a><a href="modulo-3-3.html" class="flex-1 text-center px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-500 transition-colors">Próximo Módulo →</a></div>
