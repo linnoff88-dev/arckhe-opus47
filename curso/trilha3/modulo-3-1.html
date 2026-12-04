@@ -99,7 +99,7 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 <p class="text-neutral-300 mb-4 leading-relaxed">O 4.7 prefere <strong class="text-purple-400">raciocinar com o contexto que tem</strong> a disparar Read/Grep. Essa mudança foi explícita da Anthropic: o modelo pondera antes de buscar.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-5"><h4 class="font-bold text-emerald-400 mb-2">✓ Upside</h4><ul class="space-y-1 text-sm text-neutral-300"><li>• Menos latência</li><li>• Mais coerência entre passos</li><li>• Menos ruído no contexto</li></ul></div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5"><h4 class="font-bold text-red-400 mb-2">✗ Downside</h4><ul class="space-y-1 text-sm text-neutral-300"><li>• Parece "preguiçoso" em código novo</li><li>• Pode chutar API que nêo existe</li><li>• Precisa instruçêo explícita</li></ul></div>
+<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-5"><h4 class="font-bold text-red-400 mb-2">✗ Downside</h4><ul class="space-y-1 text-sm text-neutral-300"><li>• Parece "preguiçoso" em código novo</li><li>• Pode chutar API que não existe</li><li>• Precisa instrução explícita</li></ul></div>
 </div>
 </section>
 
@@ -108,17 +108,17 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 <table class="w-full text-sm"><thead class="bg-dark-700"><tr><th class="text-left p-3 font-semibold">Effort</th><th class="text-left p-3 font-semibold">Tool calls típicos</th><th class="text-left p-3 font-semibold">Quando usar</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
 <tr><td class="p-3 text-purple-400 font-bold">low</td><td class="p-3 text-neutral-300">0–2</td><td class="p-3 text-neutral-400">arquivos conhecidos, diff cirúrgico</td></tr>
-<tr><td class="p-3 text-purple-400 font-bold">medium</td><td class="p-3 text-neutral-300">2–5</td><td class="p-3 text-neutral-400">rotina padrêo</td></tr>
+<tr><td class="p-3 text-purple-400 font-bold">medium</td><td class="p-3 text-neutral-300">2–5</td><td class="p-3 text-neutral-400">rotina padrão</td></tr>
 <tr><td class="p-3 text-purple-400 font-bold">xhigh</td><td class="p-3 text-neutral-300">6–14</td><td class="p-3 text-neutral-400">busca ampla, codebase novo</td></tr>
-<tr><td class="p-3 text-purple-400 font-bold">max</td><td class="p-3 text-neutral-300">14+</td><td class="p-3 text-neutral-400">exploraçêo investigativa profunda</td></tr>
+<tr><td class="p-3 text-purple-400 font-bold">max</td><td class="p-3 text-neutral-300">14+</td><td class="p-3 text-neutral-400">exploração investigativa profunda</td></tr>
 </tbody></table></div>
 </section>
 
 <section id="topico-3" class="mb-12"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🔓 Quando forçar busca</h2></div>
-<p class="text-neutral-300 mb-4">Três sinais que pedem instruçêo explícita para usar ferramentas:</p>
+<p class="text-neutral-300 mb-4">Três sinais que pedem instrução explícita para usar ferramentas:</p>
 <ul class="space-y-2 text-neutral-300 mb-4">
 <li class="flex items-start space-x-3"><span class="text-purple-400 mt-1">•</span><span>Codebase legado que o modelo nunca viu</span></li>
-<li class="flex items-start space-x-3"><span class="text-purple-400 mt-1">•</span><span>API interna que nêo aparece em docs públicas</span></li>
+<li class="flex items-start space-x-3"><span class="text-purple-400 mt-1">•</span><span>API interna que não aparece em docs públicas</span></li>
 <li class="flex items-start space-x-3"><span class="text-purple-400 mt-1">•</span><span>Mudança que afeta múltiplos arquivos com nome parecido</span></li>
 </ul>
 </section>
@@ -163,8 +163,8 @@ for in the conversation.</code></pre><p class="text-xs text-neutral-500 mt-2">Co
 <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📋</span> Resumo</h2>
 <div class="space-y-3 mb-8">
 <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Menos tools por default</strong><span class="text-neutral-400"> — raciocínio > busca</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Effort modula tool use</strong><span class="text-neutral-400"> — xhigh para exploraçêo</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Bloco investigate</strong><span class="text-neutral-400"> — instruçêo explícita para código novo</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Effort modula tool use</strong><span class="text-neutral-400"> — xhigh para exploração</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Bloco investigate</strong><span class="text-neutral-400"> — instrução explícita para código novo</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-purple-400 mt-1">✓</span><div><strong class="text-white">Read/Grep/Glob</strong><span class="text-neutral-400"> — trio canônico de leitura</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-6"><h3 class="font-semibold text-purple-400 mb-2">Próximo Módulo:</h3><p class="text-neutral-300">3.2 — Fan-out Paralelo</p></div>

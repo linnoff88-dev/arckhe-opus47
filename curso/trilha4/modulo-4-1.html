@@ -70,12 +70,12 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 <header class="bg-gradient-to-br from-amber-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 text-xs font-semibold rounded-full mb-4">MÓDULO 4.1</span>
 <h1 class="text-3xl sm:text-4xl font-bold mb-4">📚 Inventário da Biblioteca</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">Mapeie todos os prompts em produçêo, classifique por risco e priorize o que migrar primeiro. Sem inventário, migraçêo vira caçada às escuras.</p>
+<p class="text-lg text-neutral-400 max-w-3xl">Mapeie todos os prompts em produção, classifique por risco e priorize o que migrar primeiro. Sem inventário, migração vira caçada às escuras.</p>
 <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">7</div><div class="text-xs text-neutral-400">Tópicos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">40</div><div class="text-xs text-neutral-400">Minutos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Expert</div><div class="text-xs text-neutral-400">Nível</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Migraçêo</div><div class="text-xs text-neutral-400">Tipo</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Migração</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 </div></header>
 
@@ -87,7 +87,7 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 <rect x="60" y="60" width="110" height="100" rx="6" fill="#AA85B1" opacity="0.3" stroke="#AA85B1"/>
 <text x="115" y="100" text-anchor="middle" fill="#AA85B1" font-size="12" font-weight="700" font-family="Inter">SYSTEM</text>
 <text x="115" y="120" text-anchor="middle" fill="#AA85B1" font-size="22" font-weight="800" font-family="Inter">12</text>
-<text x="115" y="145" text-anchor="middle" fill="#a3a3a3" font-size="10" font-family="Inter">produçêo</text>
+<text x="115" y="145" text-anchor="middle" fill="#a3a3a3" font-size="10" font-family="Inter">produção</text>
 <rect x="200" y="60" width="110" height="100" rx="6" fill="#60a5fa" opacity="0.3" stroke="#60a5fa"/>
 <text x="255" y="100" text-anchor="middle" fill="#60a5fa" font-size="12" font-weight="700" font-family="Inter">HARNESS</text>
 <text x="255" y="120" text-anchor="middle" fill="#60a5fa" font-size="22" font-weight="800" font-family="Inter">8</text>
@@ -102,11 +102,11 @@ html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\
 <text x="535" y="145" text-anchor="middle" fill="#a3a3a3" font-size="10" font-family="Inter">claude.md</text>
 <circle cx="620" cy="85" r="22" fill="none" stroke="#AA85B1" stroke-width="2"/>
 <line x1="636" y1="101" x2="650" y2="115" stroke="#AA85B1" stroke-width="3"/>
-<text x="350" y="190" text-anchor="middle" fill="#d4d4d4" font-size="11" font-family="Inter">77 artefatos mapeados • 43 precisam atençêo</text>
+<text x="350" y="190" text-anchor="middle" fill="#d4d4d4" font-size="11" font-family="Inter">77 artefatos mapeados • 43 precisam atenção</text>
 </svg>
 </div>
 
-<section id="topico-1" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">📋 Mapeando todos os prompts em produçêo</h2></div>
+<section id="topico-1" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">📋 Mapeando todos os prompts em produção</h2></div>
 <p class="text-neutral-300 mb-6 leading-relaxed">O primeiro movimento expert é <strong class="text-amber-400">parar de assumir</strong> que você conhece sua biblioteca. Equipes que rodam há 1+ ano no 4.6 tipicamente têm <strong>dezenas de prompts</strong> espalhados por repos, apps e wiki.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6"><h4 class="font-bold text-amber-400 mb-3">📍 Onde procurar</h4><ul class="space-y-2 text-neutral-300 text-sm">
@@ -125,7 +125,7 @@ find . -iname "*.prompt"
 # Slash commands locais
 ls ~/.claude/commands/</code></pre></div>
 </div>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-6"><h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica Prática</h3><p class="text-neutral-300">Peça ao próprio Claude Code: <em>"Varra este monorepo e liste todos os prompts, system instructions e claude.md. Formato: caminho | tipo | última modificaçêo | tamanho."</em> Ele faz em 1 turno.</p></div>
+<div class="bg-primary/10 rounded-xl border border-primary/40 p-6"><h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica Prática</h3><p class="text-neutral-300">Peça ao próprio Claude Code: <em>"Varra este monorepo e liste todos os prompts, system instructions e claude.md. Formato: caminho | tipo | última modificação | tamanho."</em> Ele faz em 1 turno.</p></div>
 </section>
 
 <section id="topico-2" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">🏷️ Categorias: System, Harness, Snippet, Docs</h2></div>
@@ -133,7 +133,7 @@ ls ~/.claude/commands/</code></pre></div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl overflow-hidden">
 <table class="w-full text-sm"><thead class="bg-dark-700"><tr><th class="text-left p-4 font-semibold">Categoria</th><th class="text-left p-4 font-semibold">Exemplo</th><th class="text-left p-4 font-semibold">Blast radius</th><th class="text-left p-4 font-semibold">Frequência mudança</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr><td class="p-4 text-amber-400 font-bold">System</td><td class="p-4 text-neutral-300">Instruçêo base de um agente em produçêo</td><td class="p-4 text-red-400">Alto</td><td class="p-4 text-neutral-300">Trimestral</td></tr>
+<tr><td class="p-4 text-amber-400 font-bold">System</td><td class="p-4 text-neutral-300">Instrução base de um agente em produção</td><td class="p-4 text-red-400">Alto</td><td class="p-4 text-neutral-300">Trimestral</td></tr>
 <tr><td class="p-4 text-amber-400 font-bold">Harness</td><td class="p-4 text-neutral-300">Scaffold <code>init.sh</code> + <code>spec.md</code></td><td class="p-4 text-red-400">Alto</td><td class="p-4 text-neutral-300">Mensal</td></tr>
 <tr><td class="p-4 text-amber-400 font-bold">Snippet</td><td class="p-4 text-neutral-300">Bloco reusável (ex: anti-hardcoding)</td><td class="p-4 text-blue-400">Médio</td><td class="p-4 text-neutral-300">Semanal</td></tr>
 <tr><td class="p-4 text-amber-400 font-bold">Docs</td><td class="p-4 text-neutral-300"><code>claude.md</code> do repo</td><td class="p-4 text-emerald-400">Baixo</td><td class="p-4 text-neutral-300">Mensal</td></tr>
@@ -141,7 +141,7 @@ ls ~/.claude/commands/</code></pre></div>
 </section>
 
 <section id="topico-3" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🔍 Identificando "prompts de 4.6" silenciosamente</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Essas frases sêo <strong class="text-amber-400">fósseis do 4.6</strong> que ainda rodam. No 4.7 elas ativamente prejudicam performance.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed">Essas frases são <strong class="text-amber-400">fósseis do 4.6</strong> que ainda rodam. No 4.7 elas ativamente prejudicam performance.</p>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6 mb-6"><h4 class="font-bold text-red-400 mb-4">🚨 Regex detector (rode em toda biblioteca)</h4>
 <pre class="bg-dark-900 text-xs text-neutral-300 p-4 rounded overflow-x-auto"><code># Anti-patterns comuns
 git grep -iE "double[- ]check|MUST use|CRITICAL:|if in doubt" -- '*.md' '*.ts' '*.py'
@@ -161,7 +161,7 @@ git grep -iE "claude-3-(opus|sonnet)-20240" -- '*.ts' '*.py'</code></pre></div>
 </ul></div>
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-2">✓ Padrões modernos</h4>
 <ul class="space-y-2 text-neutral-300 text-sm">
-<li>"Use Read when [condiçêo específica]"</li>
+<li>"Use Read when [condição específica]"</li>
 <li>"Use Grep for content search"</li>
 <li>"Report every issue + confidence + severity"</li>
 <li><code class="text-emerald-400">thinking: {type: "adaptive"}</code></li>
@@ -174,7 +174,7 @@ git grep -iE "claude-3-(opus|sonnet)-20240" -- '*.ts' '*.py'</code></pre></div>
 <p class="text-neutral-300 mb-6 leading-relaxed">Fórmula simples: <code class="text-amber-400">Score = Impacto × Dívida</code>.</p>
 <div class="bg-dark-800 border border-dark-600 rounded-xl p-6 mb-6">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
-<div><h4 class="font-semibold text-amber-400 mb-2">Impacto (1–5)</h4><ul class="text-neutral-300 text-sm space-y-1"><li>1 = prompt pessoal local</li><li>2 = usado por 1 dev</li><li>3 = usado pelo time (5+ devs)</li><li>4 = staging</li><li>5 = produçêo com users externos</li></ul></div>
+<div><h4 class="font-semibold text-amber-400 mb-2">Impacto (1–5)</h4><ul class="text-neutral-300 text-sm space-y-1"><li>1 = prompt pessoal local</li><li>2 = usado por 1 dev</li><li>3 = usado pelo time (5+ devs)</li><li>4 = staging</li><li>5 = produção com users externos</li></ul></div>
 <div><h4 class="font-semibold text-amber-400 mb-2">Dívida (1–5)</h4><ul class="text-neutral-300 text-sm space-y-1"><li>1 = nenhum anti-pattern</li><li>2 = 1 smell menor</li><li>3 = 2–3 smells</li><li>4 = 4+ smells</li><li>5 = usa budget_tokens ou deprecated API</li></ul></div>
 </div>
 <div class="pt-4 border-t border-dark-600"><p class="text-neutral-300 text-sm"><strong class="text-amber-400">Score ≥ 15:</strong> migre esta semana. <strong class="text-amber-400">10–14:</strong> migre este mês. <strong class="text-amber-400">&lt; 10:</strong> migre no ciclo trimestral.</p></div>
@@ -187,7 +187,7 @@ git grep -iE "claude-3-(opus|sonnet)-20240" -- '*.ts' '*.py'</code></pre></div>
 - **Caminho:** `path/to/file`
 - **Tipo:** system | harness | snippet | docs
 - **Owner:** @usuário
-- **Última ediçêo:** 2025-11-XX
+- **Última edição:** 2025-11-XX
 - **Modelo-alvo atual:** claude-3-opus-20240229 ⚠️
 - **Usuários/dia:** ~N
 - **Impacto:** X/5
@@ -199,7 +199,7 @@ git grep -iE "claude-3-(opus|sonnet)-20240" -- '*.ts' '*.py'</code></pre></div>
 - [ ] budget_tokens em config — linha 8
 - [ ] CAPS LOCK imperatives — linhas 15, 33
 
-## Açêo
+## Ação
 - [ ] Migrar para claude-opus-4-7
 - [ ] Remover scaffolds 4.6
 - [ ] Adicionar snippet anti-overengineering
@@ -232,15 +232,15 @@ Investigate before answering...</code></pre></div>
 </div>
 </section>
 
-<section id="topico-7" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">7</span><h2 class="text-2xl font-bold">🎯 Prioridades: produçêo &gt; staging &gt; local</h2></div>
+<section id="topico-7" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl">7</span><h2 class="text-2xl font-bold">🎯 Prioridades: produção &gt; staging &gt; local</h2></div>
 <div class="bg-dark-800 border border-dark-600 rounded-xl overflow-hidden">
-<table class="w-full text-sm"><thead class="bg-dark-700"><tr><th class="text-left p-4 font-semibold">Tier</th><th class="text-left p-4 font-semibold">Critério</th><th class="text-left p-4 font-semibold">SLA de migraçêo</th></tr></thead>
+<table class="w-full text-sm"><thead class="bg-dark-700"><tr><th class="text-left p-4 font-semibold">Tier</th><th class="text-left p-4 font-semibold">Critério</th><th class="text-left p-4 font-semibold">SLA de migração</th></tr></thead>
 <tbody class="divide-y divide-dark-600">
-<tr><td class="p-4 text-red-400 font-bold">Produçêo</td><td class="p-4 text-neutral-300">Users externos, revenue impact</td><td class="p-4 text-neutral-300">Esta sprint</td></tr>
+<tr><td class="p-4 text-red-400 font-bold">Produção</td><td class="p-4 text-neutral-300">Users externos, revenue impact</td><td class="p-4 text-neutral-300">Esta sprint</td></tr>
 <tr><td class="p-4 text-amber-400 font-bold">Staging</td><td class="p-4 text-neutral-300">Time interno, QA</td><td class="p-4 text-neutral-300">2 semanas</td></tr>
 <tr><td class="p-4 text-blue-400 font-bold">Local</td><td class="p-4 text-neutral-300">Dev individual, scripts pessoais</td><td class="p-4 text-neutral-300">Oportunístico</td></tr>
 </tbody></table></div>
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mt-6"><h4 class="font-bold text-blue-400 mb-2">📌 Regra</h4><p class="text-neutral-300 text-sm">Nunca toque em local enquanto produçêo tiver anti-patterns. Energia limitada vai pro maior blast radius primeiro.</p></div>
+<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mt-6"><h4 class="font-bold text-blue-400 mb-2">📌 Regra</h4><p class="text-neutral-300 text-sm">Nunca toque em local enquanto produção tiver anti-patterns. Energia limitada vai pro maior blast radius primeiro.</p></div>
 </section>
 
 <section class="mb-12"><div class="bg-gradient-to-br from-amber-900/40 via-dark-800 to-dark-800 rounded-xl border border-amber-500/30 p-8">
@@ -250,7 +250,7 @@ Investigate before answering...</code></pre></div>
 <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">4 categorias</strong><span class="text-neutral-400"> — system, harness, snippet, docs</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Score = Impacto × Dívida</strong><span class="text-neutral-400"> — prioridade objetiva</span></div></div>
 <div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Prompts em arquivo versionado</strong><span class="text-neutral-400"> — nunca string literal</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Produçêo primeiro</strong><span class="text-neutral-400"> — blast radius manda</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-amber-400 mt-1">✓</span><div><strong class="text-white">Produção primeiro</strong><span class="text-neutral-400"> — blast radius manda</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8"><h3 class="font-semibold text-amber-400 mb-2">Próximo Módulo:</h3><p class="text-neutral-300">4.2 — Os 6 Scaffolds para Aposentar</p></div>
 <div class="flex flex-col sm:flex-row gap-4"><a href="../trilha3/modulo-3-7.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Módulo Anterior (3.7)</a><a href="modulo-4-2.html" class="flex-1 text-center px-6 py-3 bg-amber-600 text-white rounded-lg font-semibold hover:bg-amber-500 transition-colors">Próximo Módulo →</a></div>
