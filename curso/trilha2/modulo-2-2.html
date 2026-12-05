@@ -1,103 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt-BR" class="dark">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Módulo 2.2 — Templates ICCA Prontos</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#6C67BD',dark:{900:'#111827',800:'#1f2937',700:'#374151',600:'#4b5563'}}}}}</script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-body{font-family:'Inter',sans-serif}.dark body{background-color:#111827}
-html:not(.dark) body{background-color:#f8fafc}
-html:not(.dark) .bg-dark-900{background-color:#fff}html:not(.dark) .bg-dark-800{background-color:#f9fafb}html:not(.dark) .bg-dark-700{background-color:#f3f4f6}html:not(.dark) .bg-dark-600{background-color:#e5e7eb}
-html:not(.dark) .text-neutral-100{color:#111827}html:not(.dark) .text-neutral-300{color:#4b5563}html:not(.dark) .text-neutral-400{color:#6b7280}html:not(.dark) .text-neutral-500{color:#9ca3af}
-html:not(.dark) .border-dark-600{border-color:#d1d5db}html:not(.dark) .border-dark-700{border-color:#e5e7eb}
-html:not(.dark) .text-blue-400{color:#2563eb}html:not(.dark) .bg-blue-500\/20{background-color:rgba(37,99,235,.12)}html:not(.dark) .bg-blue-500\/10{background-color:rgba(37,99,235,.08)}html:not(.dark) .border-blue-500\/30{border-color:rgba(37,99,235,.25)}
-html:not(.dark) .hover\:bg-blue-500\/30:hover{background-color:rgba(37,99,235,.18)}
-html:not(.dark) .hover\:text-blue-400:hover{color:#2563eb}html:not(.dark) .hover\:bg-blue-500\/10:hover{background-color:rgba(37,99,235,.08)}
-html:not(.dark) .hover\:text-emerald-400:hover{color:#059669}html:not(.dark) .hover\:bg-emerald-500\/10:hover{background-color:rgba(5,150,105,.08)}
-html:not(.dark) .hover\:text-purple-400:hover{color:#7c3aed}html:not(.dark) .hover\:bg-purple-500\/10:hover{background-color:rgba(124,58,237,.08)}
-html:not(.dark) .hover\:text-amber-400:hover{color:#6C67BD}html:not(.dark) .hover\:bg-amber-500\/10:hover{background-color:rgba(217,119,6,.08)}
-html:not(.dark) [class*="bg-gradient-to"]{background-image:none!important}
-html:not(.dark) .text-primary{color:#6C67BD}html:not(.dark) .bg-primary\/10{background-color:rgba(161,98,7,.08)}html:not(.dark) .border-primary\/40{border-color:rgba(161,98,7,.25)}
-html:not(.dark) .text-sky-400{color:#697B93}html:not(.dark) .text-yellow-400{color:#6C67BD}html:not(.dark) .hover\:text-sky-300:hover{color:#697B93}
-html:not(.dark) .bg-dark-900\/95{background-color:rgba(255,255,255,.95)}
-html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\/20{background-color:rgba(5,150,105,.08)}html:not(.dark) .border-emerald-500\/30{border-color:rgba(5,150,105,.25)}
-
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen">
-
-<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14">
-<div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">🧠</span><span class="font-bold text-lg hidden sm:inline">Opus 4.7</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a></div>
-<div class="flex items-center space-x-1 sm:space-x-2">
-<a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Básico</span></a>
-<a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Intermediário</span></a>
-<a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Avançado</span></a>
-<a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Expert</span></a>
-<button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"/></svg></button>
-</div></div></div></nav>
-
-<nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4"><div class="flex items-center space-x-2 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-blue-400">Início</a><span>/</span><a href="index.html" class="hover:text-blue-400">Trilha 2</a><span>/</span><span class="text-blue-400">Módulo 2.2</span></div></nav>
-
-<header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.2</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">📋 Templates ICCA Prontos</h1>
-<p class="text-lg text-neutral-400 max-w-3xl">6 templates copy/paste para bug, feature, debug, refactor, migração e integração. Mais 1 receita para virar snippets do seu editor.</p>
-<div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">7</div><div class="text-xs text-neutral-400">Tópicos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">40</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Inter.</div><div class="text-xs text-neutral-400">Nível</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Biblioteca</div><div class="text-xs text-neutral-400">Tipo</div></div>
-</div>
-</div></header>
-
-<main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-
-<div class="mb-12 bg-dark-800 border border-dark-600 rounded-xl p-8">
-<svg viewBox="0 0 700 200" class="w-full">
-<text x="350" y="28" text-anchor="middle" fill="#a3a3a3" font-size="12" font-family="Inter">6 TEMPLATES ICCA — CARTAS DE BARALHO</text>
-<g font-family="Inter">
-<rect x="40" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="85" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">🐛</text><text x="85" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">BUG</text>
-<rect x="145" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="190" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">✨</text><text x="190" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">FEAT</text>
-<rect x="250" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="295" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">🔎</text><text x="295" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">DEBUG</text>
-<rect x="355" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="400" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">🔄</text><text x="400" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">REFAC</text>
-<rect x="460" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="505" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">📚</text><text x="505" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">MIGR</text>
-<rect x="565" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="610" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">🔗</text><text x="610" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">API</text>
-</g>
-</svg>
-</div>
-
-<section id="topico-1" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">🐛 Template — Bug fix</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O formato mais usado. Foca em reprodução concreta e critério binário.</p>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
+<!DOCTYPE html> <html lang="pt-BR" class="dark"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"> <title>Módulo 2.2 — Templates ICCA Prontos</title> <script src="https://cdn.tailwindcss.com"></script> <script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#6C67BD',dark:{900:'#111827',800:'#1f2937',700:'#374151',600:'#4b5563'}}}}}</script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet"> <style>body{font-family:Inter,sans-serif}.dark body{background-color:#111827}html:not(.dark) body{background-color:#f8fafc}html:not(.dark) .bg-dark-900{background-color:#fff}html:not(.dark) .bg-dark-800{background-color:#f9fafb}html:not(.dark) .bg-dark-700{background-color:#f3f4f6}html:not(.dark) .bg-dark-600{background-color:#e5e7eb}html:not(.dark) .text-neutral-100{color:#111827}html:not(.dark) .text-neutral-300{color:#4b5563}html:not(.dark) .text-neutral-400{color:#6b7280}html:not(.dark) .text-neutral-500{color:#9ca3af}html:not(.dark) .border-dark-600{border-color:#d1d5db}html:not(.dark) .border-dark-700{border-color:#e5e7eb}html:not(.dark) .text-blue-400{color:#2563eb}html:not(.dark) .bg-blue-500\/20{background-color:rgba(37,99,235,.12)}html:not(.dark) .bg-blue-500\/10{background-color:rgba(37,99,235,.08)}html:not(.dark) .border-blue-500\/30{border-color:rgba(37,99,235,.25)}html:not(.dark) .hover\:bg-blue-500\/30:hover{background-color:rgba(37,99,235,.18)}html:not(.dark) .hover\:text-blue-400:hover{color:#2563eb}html:not(.dark) .hover\:bg-blue-500\/10:hover{background-color:rgba(37,99,235,.08)}html:not(.dark) .hover\:text-emerald-400:hover{color:#059669}html:not(.dark) .hover\:bg-emerald-500\/10:hover{background-color:rgba(5,150,105,.08)}html:not(.dark) .hover\:text-purple-400:hover{color:#7c3aed}html:not(.dark) .hover\:bg-purple-500\/10:hover{background-color:rgba(124,58,237,.08)}html:not(.dark) .hover\:text-amber-400:hover{color:#6c67bd}html:not(.dark) .hover\:bg-amber-500\/10:hover{background-color:rgba(217,119,6,.08)}html:not(.dark) [class*=bg-gradient-to]{background-image:none!important}html:not(.dark) .text-primary{color:#6c67bd}html:not(.dark) .bg-primary\/10{background-color:rgba(161,98,7,.08)}html:not(.dark) .border-primary\/40{border-color:rgba(161,98,7,.25)}html:not(.dark) .text-sky-400{color:#697b93}html:not(.dark) .text-yellow-400{color:#6c67bd}html:not(.dark) .hover\:text-sky-300:hover{color:#697b93}html:not(.dark) .bg-dark-900\/95{background-color:rgba(255,255,255,.95)}html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-900\/20{background-color:rgba(5,150,105,.08)}html:not(.dark) .border-emerald-500\/30{border-color:rgba(5,150,105,.25)}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body class="bg-dark-900 text-neutral-100 min-h-screen"> <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"> <div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300"><span class="text-2xl">🧠</span><span class="font-bold text-lg hidden sm:inline">Opus 4.7</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">Arckhé</a></div> <div class="flex items-center space-x-1 sm:space-x-2"> <a href="../trilha1/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Básico</span></a> <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Intermediário</span></a> <a href="../trilha3/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Avançado</span></a> <a href="../trilha4/index.html" class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Expert</span></a> <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2"><svg id="theme-toggle-dark-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg><svg id="theme-toggle-light-icon" class="hidden w-5 h-5 text-neutral-300" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd" clip-rule="evenodd"/></svg></button> </div></div></div></nav> <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4"><div class="flex items-center space-x-2 text-sm text-neutral-400"><a href="../../index.html" class="hover:text-blue-400">Início</a><span>/</span><a href="index.html" class="hover:text-blue-400">Trilha 2</a><span>/</span><span class="text-blue-400">Módulo 2.2</span></div></nav> <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.2</span> <h1 class="text-3xl sm:text-4xl font-bold mb-4">📋 Templates ICCA Prontos</h1> <p class="text-lg text-neutral-400 max-w-3xl">6 templates copy/paste para bug, feature, debug, refactor, migração e integração. Mais 1 receita para virar snippets do seu editor.</p> <div class="grid grid-cols-4 gap-4 mt-8 max-w-2xl"> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">7</div><div class="text-xs text-neutral-400">Tópicos</div></div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">40</div><div class="text-xs text-neutral-400">Minutos</div></div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Inter.</div><div class="text-xs text-neutral-400">Nível</div></div> <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Biblioteca</div><div class="text-xs text-neutral-400">Tipo</div></div> </div> </div></header> <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12"> <div class="mb-12 bg-dark-800 border border-dark-600 rounded-xl p-8"> <svg viewBox="0 0 700 200" class="w-full"> <text x="350" y="28" text-anchor="middle" fill="#a3a3a3" font-size="12" font-family="Inter">6 TEMPLATES ICCA — CARTAS DE BARALHO</text> <g font-family="Inter"> <rect x="40" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="85" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">🐛</text><text x="85" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">BUG</text> <rect x="145" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="190" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">✨</text><text x="190" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">FEAT</text> <rect x="250" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="295" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">🔎</text><text x="295" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">DEBUG</text> <rect x="355" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="400" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">🔄</text><text x="400" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">REFAC</text> <rect x="460" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="505" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">📚</text><text x="505" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">MIGR</text> <rect x="565" y="55" width="90" height="120" rx="6" fill="#1e3a8a" opacity="0.4" stroke="#60a5fa" stroke-width="1.5"/><text x="610" y="110" text-anchor="middle" fill="#60a5fa" font-size="28">🔗</text><text x="610" y="145" text-anchor="middle" fill="#93c5fd" font-size="11" font-weight="700">API</text> </g> </svg> </div> <section id="topico-1" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">1</span><h2 class="text-2xl font-bold">🐛 Template — Bug fix</h2></div> <p class="text-neutral-300 mb-6 leading-relaxed">O formato mais usado. Foca em reprodução concreta e critério binário.</p> <div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
 Bug: [sintoma em 1 frase]
 Impacto: [quem é afetado, com que frequência]
 Repro: [passos ou curl/payload]
@@ -112,12 +44,7 @@ Repro: [passos ou curl/payload]
 
 # CRITERIA
 - [comando de teste] passa
-- Diff ≤ [N] arquivos</code></pre></div>
-</section>
-
-<section id="topico-2" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">✨ Template — Feature nova</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Feature bem briefada sai em 1 turno. Escopo explícito evita mission creep.</p>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
+- Diff ≤ [N] arquivos</code></pre></div> </section> <section id="topico-2" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">2</span><h2 class="text-2xl font-bold">✨ Template — Feature nova</h2></div> <p class="text-neutral-300 mb-6 leading-relaxed">Feature bem briefada sai em 1 turno. Escopo explícito evita mission creep.</p> <div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
 Adicionar [feature] para [perfil de usuário]
 Motivo de negócio: [uma frase mensurável]
 Comportamento esperado: [happy path em 3 linhas]
@@ -135,12 +62,7 @@ Comportamento esperado: [happy path em 3 linhas]
 # CRITERIA
 - Testes novos passam: [path]
 - Nenhum teste existente quebra
-- Feature toggle: [flag] (desativada por padrão)</code></pre></div>
-</section>
-
-<section id="topico-3" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🔎 Template — Investigação/debug</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Separa diagnóstico de correção. Pede hipóteses ranqueadas.</p>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
+- Feature toggle: [flag] (desativada por padrão)</code></pre></div> </section> <section id="topico-3" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">3</span><h2 class="text-2xl font-bold">🔎 Template — Investigação/debug</h2></div> <p class="text-neutral-300 mb-6 leading-relaxed">Separa diagnóstico de correção. Pede hipóteses ranqueadas.</p> <div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
 Entender por que [sintoma]. NÃO corrigir ainda.
 Output: 3 hipóteses ranqueadas por probabilidade,
         cada uma com teste de confirmação.
@@ -157,12 +79,7 @@ Output: 3 hipóteses ranqueadas por probabilidade,
 # CRITERIA
 - 3 hipóteses concretas
 - Cada hipótese com evidência + contra-evidência
-- Recomendação final</code></pre></div>
-</section>
-
-<section id="topico-4" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span><h2 class="text-2xl font-bold">🔄 Template — Refactor multi-arquivo</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">O maior buraco de tokens quando mal-briefado. Liste todos os call-sites.</p>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
+- Recomendação final</code></pre></div> </section> <section id="topico-4" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">4</span><h2 class="text-2xl font-bold">🔄 Template — Refactor multi-arquivo</h2></div> <p class="text-neutral-300 mb-6 leading-relaxed">O maior buraco de tokens quando mal-briefado. Liste todos os call-sites.</p> <div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
 Refatorar [padrão] para [padrão novo]
 Motivo: [dado concreto — 3x copy/paste, DRY, etc]
 
@@ -180,12 +97,7 @@ Motivo: [dado concreto — 3x copy/paste, DRY, etc]
 # CRITERIA
 - `npm test` verde
 - `git diff --stat` ≤ 5 arquivos
-- Sem `any` novos</code></pre></div>
-</section>
-
-<section id="topico-5" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold">📚 Template — Migração de legado</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Sem spec escrita, alucinação é garantida. Testes caracterizadores primeiro.</p>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
+- Sem `any` novos</code></pre></div> </section> <section id="topico-5" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">5</span><h2 class="text-2xl font-bold">📚 Template — Migração de legado</h2></div> <p class="text-neutral-300 mb-6 leading-relaxed">Sem spec escrita, alucinação é garantida. Testes caracterizadores primeiro.</p> <div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
 Migrar [módulo] de [tech A] para [tech B]
 Critério de equivalência: comportamento em [spec link]
 
@@ -202,12 +114,7 @@ Critério de equivalência: comportamento em [spec link]
 # CRITERIA
 - Testes caracterizadores ≥ 20 casos
 - Cobertura de linha ≥ 85%
-- Doc de migração em /docs/migrations/[nome].md</code></pre></div>
-</section>
-
-<section id="topico-6" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold">🔗 Template — Integração com API externa</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Falham mais por premissa oculta que por código. Nunca deixe o modelo inferir auth.</p>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
+- Doc de migração em /docs/migrations/[nome].md</code></pre></div> </section> <section id="topico-6" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">6</span><h2 class="text-2xl font-bold">🔗 Template — Integração com API externa</h2></div> <p class="text-neutral-300 mb-6 leading-relaxed">Falham mais por premissa oculta que por código. Nunca deixe o modelo inferir auth.</p> <div class="bg-dark-800 border border-dark-600 rounded-lg p-4 mb-6"><pre class="text-xs text-neutral-300 overflow-x-auto"><code># INTENT
 Integrar com [API Xyz] para [ação específica]
 
 # CONTRATOS
@@ -229,43 +136,52 @@ Integrar com [API Xyz] para [ação específica]
 # CRITERIA
 - Mock server roda localmente
 - Testes cobrem: 200, 4xx, 5xx, timeout
-- Nenhum secret hard-coded</code></pre></div>
-</section>
-
-<section id="topico-7" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">7</span><h2 class="text-2xl font-bold">💾 Como salvar como snippets</h2></div>
-<p class="text-neutral-300 mb-6 leading-relaxed">Atalho &gt; memória. 1 gatilho por template.</p>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h4 class="font-semibold text-blue-400 mb-3">VSCode snippets.json</h4><pre class="text-xs text-neutral-300 overflow-x-auto"><code>"ICCA Bug": {
+- Nenhum secret hard-coded</code></pre></div> </section> <section id="topico-7" class="mb-16"><div class="flex items-center space-x-4 mb-6"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl">7</span><h2 class="text-2xl font-bold">💾 Como salvar como snippets</h2></div> <p class="text-neutral-300 mb-6 leading-relaxed">Atalho &gt; memória. 1 gatilho por template.</p> <div class="grid grid-cols-1 md:grid-cols-2 gap-6"> <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h4 class="font-semibold text-blue-400 mb-3">VSCode snippets.json</h4><pre class="text-xs text-neutral-300 overflow-x-auto"><code>"ICCA Bug": {
   "prefix": "icca-bug",
   "body": ["# INTENT", "Bug: $1", ...]
-}</code></pre></div>
-<div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h4 class="font-semibold text-blue-400 mb-3">Claude Code commands</h4><pre class="text-xs text-neutral-300 overflow-x-auto"><code>~/.claude/commands/icca-bug.md
+}</code></pre></div> <div class="bg-dark-800 border border-dark-600 rounded-lg p-5"><h4 class="font-semibold text-blue-400 mb-3">Claude Code commands</h4><pre class="text-xs text-neutral-300 overflow-x-auto"><code>~/.claude/commands/icca-bug.md
 ~/.claude/commands/icca-feat.md
-# rode com /icca-bug</code></pre></div>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mt-6"><h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica</h3><p class="text-neutral-300">Versione os snippets no repo dotfiles. Compartilhar com a equipe tira dúvida de "qual é o template oficial".</p></div>
-</section>
-
-<section class="mb-12"><div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📋</span> Resumo</h2>
-<div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">6 templates</strong><span class="text-neutral-400"> — bug, feature, debug, refactor, migração, API</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Todos seguem ICCA</strong><span class="text-neutral-400"> — mesma espinha dorsal</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Snippet por template</strong><span class="text-neutral-400"> — VSCode/Alfred/Claude Code</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Versione no git</strong><span class="text-neutral-400"> — equipe alinhada</span></div></div>
-</div>
-<div class="bg-dark-800/50 rounded-lg p-4 mb-8"><h3 class="font-semibold text-blue-400 mb-2">Próximo Módulo:</h3><p class="text-neutral-300">2.3 — Níveis de Effort</p></div>
-<div class="flex flex-col sm:flex-row gap-4"><a href="modulo-2-1.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Módulo Anterior</a><a href="modulo-2-3.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Próximo Módulo →</a></div>
-</div></section>
-
-</main>
-
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>Módulo 2.2 — Trilha 2 Intermediário — <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></p></div></footer>
-
-<script>
-const t=document.getElementById('theme-toggle'),d=document.getElementById('theme-toggle-dark-icon'),l=document.getElementById('theme-toggle-light-icon'),h=document.documentElement;
+# rode com /icca-bug</code></pre></div> </div> <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mt-6"><h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica</h3><p class="text-neutral-300">Versione os snippets no repo dotfiles. Compartilhar com a equipe tira dúvida de "qual é o template oficial".</p></div> </section> <section class="mb-12"><div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8"> <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">📋</span> Resumo</h2> <div class="space-y-4 mb-8"> <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">6 templates</strong><span class="text-neutral-400"> — bug, feature, debug, refactor, migração, API</span></div></div> <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Todos seguem ICCA</strong><span class="text-neutral-400"> — mesma espinha dorsal</span></div></div> <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Snippet por template</strong><span class="text-neutral-400"> — VSCode/Alfred/Claude Code</span></div></div> <div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-white">Versione no git</strong><span class="text-neutral-400"> — equipe alinhada</span></div></div> </div> <div class="bg-dark-800/50 rounded-lg p-4 mb-8"><h3 class="font-semibold text-blue-400 mb-2">Próximo Módulo:</h3><p class="text-neutral-300">2.3 — Níveis de Effort</p></div> <div class="flex flex-col sm:flex-row gap-4"><a href="modulo-2-1.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors">← Módulo Anterior</a><a href="modulo-2-3.html" class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors">Próximo Módulo →</a></div> </div></section> </main> <footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>Módulo 2.2 — Trilha 2 Intermediário — <a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300">Arckhé</a></p></div></footer> <script> const t=document.getElementById('theme-toggle'),d=document.getElementById('theme-toggle-dark-icon'),l=document.getElementById('theme-toggle-light-icon'),h=document.documentElement;
 if(localStorage.getItem('theme')==='light'||(!localStorage.getItem('theme')&&!h.classList.contains('dark'))){d.classList.remove('hidden');h.classList.remove('dark')}else{l.classList.remove('hidden')}
-t.addEventListener('click',()=>{d.classList.toggle('hidden');l.classList.toggle('hidden');h.classList.toggle('dark');localStorage.setItem('theme',h.classList.contains('dark')?'dark':'light')});
-</script>
-</body>
-</html>
+t.addEventListener('click',()=>{d.classList.toggle('hidden');l.classList.toggle('hidden');h.classList.toggle('dark');localStorage.setItem('theme',h.classList.contains('dark')?'dark':'light')}); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
