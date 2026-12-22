@@ -1,22 +1,22 @@
-[![arckhe-opus47 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-opus47/)
-
 # arckhe-opus47 — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-opus47](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-opus47/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-opus47/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-opus47/](https://linnoff88-dev.github.io/arckhe-opus47/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `curso/` | Conteúdo publicado |
+- `curso`
+- `index.html`
 
-## Navegação
+## Na mesma família (N14)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-opus47/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-opus47)
+Outros projetos do núcleo **N14** — Claude Code / Codex (ferramentas e cursos):
+
+- [claude-code-2-na-pratica](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/guia/)
+- [claude-gestor-agentes](https://linnoff88-dev.github.io/arckhe-claude-gestor-agentes/guia/)
+- [medidor-de-limite](https://linnoff88-dev.github.io/arckhe-medidor-de-limite/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-opus47](https://github.com/linnoff88-dev/arckhe-opus47)
+ARCKHÉ AI · [arckhe-opus47](https://github.com/linnoff88-dev/arckhe-opus47)
